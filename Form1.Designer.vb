@@ -29,6 +29,7 @@ Partial Class Form1
         parkbtn = New Button()
         dashbtn = New Button()
         pnlMain = New Panel()
+        Button1 = New Button()
         Panel1.SuspendLayout()
         CType(PictureBox4, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
@@ -36,6 +37,7 @@ Partial Class Form1
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(30), CByte(30), CByte(30))
+        Panel1.Controls.Add(Button1)
         Panel1.Controls.Add(PictureBox4)
         Panel1.Controls.Add(transbtn)
         Panel1.Controls.Add(parkbtn)
@@ -108,6 +110,20 @@ Partial Class Form1
         pnlMain.Size = New Size(1661, 893)
         pnlMain.TabIndex = 1
         ' 
+        ' Button1
+        ' 
+        Button1.BackColor = Color.Transparent
+        Button1.FlatAppearance.BorderSize = 0
+        Button1.FlatStyle = FlatStyle.Flat
+        Button1.Font = New Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Button1.ForeColor = Color.Silver
+        Button1.Location = New Point(46, 417)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(141, 51)
+        Button1.TabIndex = 48
+        Button1.Text = "Account Management"
+        Button1.UseVisualStyleBackColor = False
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -131,5 +147,6 @@ Partial Class Form1
     Friend WithEvents transbtn As Button
     Friend WithEvents pnlMain As Panel
     Friend WithEvents PictureBox4 As PictureBox
+    Friend WithEvents Button1 As Button
 
 End Class
